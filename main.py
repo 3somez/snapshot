@@ -130,3 +130,5 @@ def contruct_airdrop_transaction(start, end):
 
 contruct_airdrop_transaction(0, 100)
 contruct_airdrop_transaction(100, 250)
+Menambahkan nama saya ke daftar kontributor.
+
